@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="icon" type="image/png" href="./docs/png/logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer"/>
   <link rel="stylesheet" href="./css/index.css"/>
 </head>
 <body>
@@ -20,8 +21,6 @@
     <a class="nav-link" href="#">Projects</a>
     <a class="nav-link" href="#">Docs</a>
   </nav>
-  <!-- Charles Babbage bio tab -->
-  <a class="nav-link babbage-tab" href="#" onclick="showPage('babbage');return false;">Cripto-chisme</a>
   <!-- Github link -->
   <a class="nav-link nav-gh" href="https://github.com/AintTavo" target="_blank">GitHub ↗</a>
   <div class="nav-right">v2.0</div>
@@ -35,7 +34,6 @@
   <a class="mobile-menu-link active" id="mob-home" href="#" onclick="mobileNav('home')">Home</a>
   <a class="mobile-menu-link" id="mob-projects" href="#" onclick="mobileNav('projects')">Projects</a>
   <a class="mobile-menu-link" id="mob-docs" href="#" onclick="mobileNav('docs')">Docs</a>
-  <a class="mobile-menu-link" id="mob-babbage" href="#" onclick="mobileNav('babbage')">Babbage</a>
   <a class="mobile-menu-link" href="https://github.com/" target="_blank">GitHub ↗</a>
 </div>
 
@@ -338,7 +336,7 @@
     <div class="docs-header">
       <div class="docs-header-tag">documents & credentials</div>
       <h1>Documentación</h1>
-      <p>Certificados, credenciales y materiales de referencia.</p>
+      <p>Curriculum, certificados y publicaciones.</p>
     </div>
 
     <!-- CV block -->
@@ -360,24 +358,6 @@
       </a>
     </div>
 
-    <div class="cv-block">
-      <div class="cv-block-left">
-        <div class="cv-icon-wrap">
-          <img class="cv-logo" src="./docs/png/cv-logo.png" alt="RSA"
-            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-          <div class="cv-logo-fallback">RSA</div>
-        </div>
-        <div class="cv-meta">
-          <div class="cv-label">Llave personal en RSA</div>
-          <div class="cv-name">RSA Public Key</div>
-          <div class="cv-desc">Mandar mensajes cifrados a partir de una llave publica</div>
-        </div>
-      </div>
-      <a class="cv-btn" href="./docs/keys/rsa_pub.key" target="_blank">
-        <span class="cv-btn-icon">↓</span> Descargar Llave
-      </a>
-    </div>
-
     <!-- Language certs -->
     <div class="docs-section">
       <div class="docs-sec-header">
@@ -388,173 +368,46 @@
       <div class="cert-grid" id="lang-cert-grid"></div>
     </div>
 
-    <!-- Tech certs -->
+    <!-- Publications -->
     <div class="docs-section">
       <div class="docs-sec-header">
         <span class="docs-sec-num">02</span>
+        <span class="docs-sec-title">Publicaciones</span>
+        <div class="docs-sec-line"></div>
+      </div>
+      <div class="cert-grid">
+        <a class="cert-card paper-card" href="./html/doc-pages/paper_modexp_arm.html" target="_blank">
+          <div class="cert-logo-wrap">
+            <i class="fa-solid fa-file-lines paper-icon" aria-hidden="true"></i>
+          </div>
+          <div class="cert-info">
+            <div class="paper-venue">ICECER 2026 · Istanbul, Türkiye · 3–5 dic 2026</div>
+            <div class="cert-name">Performance Comparison of Fast Modular Exponentiation Algorithms for Public-Key Cryptography on ARM Architectures</div>
+            <div class="paper-authors">G. Gallegos-Garcia, L. G. Acosta Santos, <strong>G. Zaragoza Guerrero</strong>, D. D. Estrada Chavez, J. M. Martínez Acosta, A. F. De Abiega-L'Eglisse</div>
+            <div class="cert-desc">Comparación de rendimiento de siete algoritmos de exponenciación modular rápida (GMP, binario LtR/RtL, sliding-window, NAF, wNAF y AZR) en cinco Raspberry Pi, midiendo tiempo de ejecución, ciclos de CPU, energía estimada y uso de RAM para operandos de 80, 128 y 256 bits.</div>
+            <div class="cert-meta">
+              <span class="cert-tag hi">Paper</span>
+              <span class="cert-tag">Criptografía</span>
+              <span class="cert-tag">ARM</span>
+              <span class="cert-tag">IoT</span>
+              <span class="cert-tag">Raspberry Pi</span>
+              <span class="cert-tag">IPN</span>
+            </div>
+          </div>
+          <div class="cert-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+    <!-- Tech certs -->
+    <div class="docs-section">
+      <div class="docs-sec-header">
+        <span class="docs-sec-num">03</span>
         <span class="docs-sec-title">Certificaciones Técnicas</span>
         <div class="docs-sec-line"></div>
       </div>
       <div class="cert-grid" id="tech-cert-grid"></div>
     </div>
-  </div>
-</div>
 
-<!-- ════════════════════════════════
-     BABBAGE PAGE
-════════════════════════════════ -->
-<div class="page" id="page-babbage">
-  <div class="babbage-wrap">
-
-    <div class="babbage-header">
-      <div class="babbage-header-tag">figura histórica</div>
-      <h1>Charles Babbage</h1>
-      <p class="babbage-subtitle">El padre de la computación · 1791 – 1871</p>
-    </div>
-
-    <!-- Layout: bio izquierda | foto derecha -->
-    <div class="babbage-layout">
-
-      <!-- Columna principal de bio -->
-      <div class="babbage-bio-col">
-
-        <div class="babbage-section">
-          <div class="babbage-sec-label">// 01 · Origen</div>
-          <!-- Espacio para imagen 1:1 -->
-          <div class="babbage-img-wrap">
-            <img class="babbage-img" src="./docs/png/babbage/charles_babbage.png" alt="Babbage joven"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-            <div class="babbage-img-fallback">
-              <span>Imagen · Origen</span>
-            </div>
-          </div>
-          <p class="babbage-p">
-            Charles Babbage nació el 26 de diciembre de 1791 en Londres, Inglaterra. Hijo de un banquero,
-            creció en una familia acomodada que le permitió acceder a una educación de primer nivel.
-            Desde joven demostró un talento extraordinario para las matemáticas, llegando a estudiar en el
-            Trinity College y el Peterhouse de Cambridge, donde se graduó en 1814.
-          </p>
-          <p class="babbage-p">
-            Su insatisfacción con los errores en las tablas matemáticas de la época —calculadas a mano por
-            equipos de personas— sembró la semilla de lo que se convertiría en la obsesión de su vida:
-            construir una máquina capaz de calcular sin error.
-          </p>
-        </div>
-
-        <div class="babbage-section">
-          <div class="babbage-sec-label">// 02 · La Máquina Diferencial</div>
-          <!-- Espacio para imagen 1:1 -->
-          <div class="babbage-img-wrap">
-            <img class="babbage-img" src="./docs/png/babbage/difference_engine_1.png" alt="Máquina Diferencial"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-            <div class="babbage-img-fallback">
-              <span>Imagen · Máquina Diferencial</span>
-            </div>
-          </div>
-          <p class="babbage-p">
-            En 1822 Babbage propuso la <strong>Difference Engine No. 1</strong>: una máquina mecánica capaz
-            de calcular y tabular funciones polinomiales. Obtuvo financiamiento del gobierno británico y
-            pasó décadas tratando de construirla, aunque el proyecto nunca se completó en vida del inventor
-            debido a conflictos con el maquinista Joseph Clement y la complejidad de las piezas requeridas.
-          </p>
-          <p class="babbage-p">
-            El London Science Museum completó la Difference Engine No. 2 —diseñada entre 1847 y 1849— en
-            1991, demostrando que los planos de Babbage eran correctos y funcionales. La máquina tiene
-            4,000 piezas y pesa 2.6 toneladas.
-          </p>
-        </div>
-
-        <div class="babbage-section">
-          <div class="babbage-sec-label">// 03 · La Máquina Analítica</div>
-          <!-- Espacio para imagen 1:1 -->
-          <div class="babbage-img-wrap">
-            <img class="babbage-img" src="./docs/png/babbage/analytical_engine.png" alt="Máquina Analítica"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-            <div class="babbage-img-fallback">
-              <span>Imagen · Máquina Analítica</span>
-            </div>
-          </div>
-          <p class="babbage-p">
-            La verdadera revolución llegó con la <strong>Analytical Engine</strong>, concebida a partir de
-            1837. Este diseño era radicalmente diferente: incluía una <em>Mill</em> (unidad de procesamiento
-            análoga a una CPU moderna), un <em>Store</em> (memoria para 1,000 números de 50 dígitos),
-            tarjetas perforadas de entrada tomadas de los telares Jacquard, y salidas impresas.
-          </p>
-          <p class="babbage-p">
-            La matemática Ada Lovelace —con quien Babbage colaboró estrechamente— tradujo y amplió las
-            notas del ingeniero militar italiano Luigi Menabrea sobre la máquina. Sus anotaciones incluían
-            lo que hoy se reconoce como el primer algoritmo publicado para ser procesado por una máquina,
-            convirtiéndola en la primera programadora de la historia.
-          </p>
-        </div>
-
-        <div class="babbage-section">
-          <div class="babbage-sec-label">// 04 · Legado</div>
-          <!-- Espacio para imagen 1:1 -->
-          <div class="babbage-img-wrap">
-            <img class="babbage-img" src="./docs/png/babbage/legacy.png" alt="Legado de Babbage"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-            <div class="babbage-img-fallback">
-              <span>Imagen · Legado</span>
-            </div>
-          </div>
-          <p class="babbage-p">
-            Babbage murió el 18 de octubre de 1871 sin haber completado ninguna de sus máquinas. Sin
-            embargo, sus diseños contenían conceptos que resurgirían un siglo después: control de flujo
-            condicional, bucles, subrutinas y la separación entre programa y datos. Alan Turing, John von
-            Neumann y los pioneros del siglo XX construyeron, sin saberlo, sobre los cimientos que Babbage
-            había imaginado en papel y latón.
-          </p>
-          <p class="babbage-p">
-            Más allá de la computación, Babbage fue un polímata activo: contribuyó a la criptografía
-            (descubrió un método para descifrar el cifrado de Vigenère, aunque no lo publicó), fundó la
-            Royal Astronomical Society y escribió tratados sobre economía industrial. Su libro
-            <em>On the Economy of Machinery and Manufactures</em> (1832) anticipó conceptos de
-            la cadena de producción moderna.
-          </p>
-          <div class="babbage-quote">
-            <span class="babbage-quote-mark">"</span>
-            En dos ocasiones me han preguntado: 'Dígame, señor Babbage, si mete números equivocados en la máquina, ¿saldrán respuestas correctas?' No soy capaz de comprender correctamente qué tipo de confusión de ideas podría provocar tal pregunta.
-            <span class="babbage-quote-attr">— Charles Babbage</span>
-          </div>
-        </div>
-
-      </div><!-- /babbage-bio-col -->
-
-      <!-- Sidebar de datos rápidos -->
-      <aside class="babbage-sidebar">
-        <div class="babbage-card">
-          <div class="babbage-card-label">Nacimiento</div>
-          <div class="babbage-card-val">26 dic 1791</div>
-          <div class="babbage-card-sub">Londres, Inglaterra</div>
-        </div>
-        <div class="babbage-card">
-          <div class="babbage-card-label">Fallecimiento</div>
-          <div class="babbage-card-val">18 oct 1871</div>
-          <div class="babbage-card-sub">Londres, Inglaterra · 79 años</div>
-        </div>
-        <div class="babbage-card">
-          <div class="babbage-card-label">Profesión</div>
-          <div class="babbage-card-val">Matemático</div>
-          <div class="babbage-card-sub">Filósofo · Inventor · Economista</div>
-        </div>
-        <div class="babbage-card hi">
-          <div class="babbage-card-label">Conocido por</div>
-          <div class="babbage-card-val">Padre de la<br/>Computación</div>
-        </div>
-        <div class="babbage-card">
-          <div class="babbage-card-label">Instituciones</div>
-          <div class="babbage-card-val">Cambridge</div>
-          <div class="babbage-card-sub">Trinity · Peterhouse · 1810–1814</div>
-        </div>
-        <div class="babbage-card">
-          <div class="babbage-card-label">Inventos clave</div>
-          <div class="babbage-card-val">Difference Engine</div>
-          <div class="babbage-card-sub">Analytical Engine · Cálculo de tablas</div>
-        </div>
-      </aside>
-
-    </div><!-- /babbage-layout -->
   </div>
 </div>
 
